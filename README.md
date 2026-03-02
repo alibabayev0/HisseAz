@@ -1,4 +1,4 @@
-# HisseAz
+# Hisse Az - Fractional RE
 
 🌐 **Live Demo:** http://hisseaz.vercel.app/
 
